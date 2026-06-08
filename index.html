@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+        h1 { color: #2d3748; }
+        .badge {
+            background: #4299e1;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin: 4px;
+            display: inline-block;
+        }
+        .info { color: #4a5568; margin: 8px 0; font-size: 16px; }
+        .docker-badge {
+            background: #0db7ed;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            display: inline-block;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>👋 Hi, I'm Soorya!</h1>
+        <p class="info">🎓 <strong>Role:</strong> Senior Software Engineer</p>
+        <p class="info">📧 <strong>Email:</strong> soorya@example.com</p>
+        <p class="info">📍 <strong>Location:</strong> Chennai, India</p>
+        <p class="info">🏢 <strong>Domain:</strong> Logistics & Freight Management</p>
+        <br>
+        <p><strong>Skills:</strong></p>
+        <span class="badge">Docker</span>
+        <span class="badge">AWS EC2</span>
+        <span class="badge">Jenkins</span>
+        <span class="badge">Python</span>
+        <span class="badge">GitHub</span>
+        <br><br>
+        <div class="docker-badge">🐳 Served via Docker + Nginx</div>
+    </div>
+</body>
+</html>
